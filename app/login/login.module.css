@@ -1,0 +1,18 @@
+.wrapper {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  background: linear-gradient(135deg, #e6f4ff 0%, #f9f0ff 100%);
+}
+
+.card {
+  width: 100%;
+  max-width: 400px;
+}
+
+.hint {
+  margin-top: 16px;
+  font-size: 12px;
+}
